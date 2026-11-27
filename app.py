@@ -69,7 +69,7 @@ if prompt:
                 content = ""
 
         if content:
-             full_response += content
+            full_response += content
             message.chat_message("assistant").write(full_response)
     print(f"模型回答{full_response}")
     st.session_state.messages.append({"role": "assistant", "content":full_response})
