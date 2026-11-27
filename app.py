@@ -59,7 +59,7 @@ if prompt:
         print(f"原始字符串{chunk},类型{type(chunk)}")
 
         if isinstance(chunk,str):
-            full_response += chunk
+            content += chunk
 
         else:
             try:
@@ -69,7 +69,7 @@ if prompt:
                 content = ""
 
         if content:
-            content += content
+             full_response += content
             message.chat_message("assistant").write(full_response)
     print(f"模型回答{full_response}")
     st.session_state.messages.append({"role": "assistant", "content":full_response})
